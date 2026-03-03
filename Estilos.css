@@ -1,0 +1,82 @@
+/*Los siguientes 3 selectores de clase se encargan de diseñar el contenido de los div
+que estan dentro del main*/
+.medico1{
+    background-color: #f3d7f7;
+    border: 2px solid #eebbf5;
+}
+
+.medico2{
+    background-color: #A9D6E5;
+    border: 2px solid #89C2D9;
+}
+
+.medico3{
+    background-color:#99e0cf;
+    border: 2px solid #77dbc2;
+}
+
+/*El selector de clase diseñoGeneralTarjetas se encarga de aplicar el diseño  que va igual en 
+todas las tarjetas*/
+.diseñoGeneralTarjetas {
+    font-size: 15px;
+    border-radius: 15px;
+    padding-bottom: 2px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/*El selector de agrupación se encarga de darle la margen al texto que se encuentra 
+en los parrafos y en los h4, para que se vea el texto organizado y no quede en el borde del div*/
+p,h3{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.list-group-item{
+    word-wrap: break-word;
+}
+    
+header {
+    background-color: #16254C; 
+    color: white;
+}
+
+.profile-info {
+    text-align: center;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #dcdcdc; 
+}
+
+.finalFooter{
+    background-color: #00000033;
+}
+
+footer{
+    color: #ffffff;
+    text-align: center;
+    background-color: #16254C;
+}
+
+.obligatorios{
+    color: red
+}
+
+.carouselFijo{
+    height: 300;
+}
+
+.menu{
+    background-color: #26365f;
+}
