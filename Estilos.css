@@ -73,10 +73,10 @@ footer{
     color: red
 }
 
-.carouselFijo{
-    height: 300;
-}
-
 .menu{
     background-color: #26365f;
+}
+
+.margen{
+    padding-left: 10px;
 }
